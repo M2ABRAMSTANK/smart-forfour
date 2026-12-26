@@ -1,0 +1,9 @@
+# Synthetic decoder examples for 2018, forfour electric drive.
+command_id: 743.763.22200C|f=2017-2021
+test_cases:
+- expected_values:
+    FORFOUR_ED4_AAT: 10
+  response: '7630762200CAA5501F4'
+- expected_values:
+    FORFOUR_ED4_AAT: -4.5
+  response: '7630762200C12340163'

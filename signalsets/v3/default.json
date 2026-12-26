@@ -1,5 +1,12 @@
 { "notice": "Shipping a product with OBDb data? Get in touch before you launch: email obdb@clutch.engineering and join the Pelican Discord (https://discord.gg/AdJNJqF5vC). OBDb data is licensed CC BY-SA 4.0; see https://github.com/OBDb for how to credit it. If you're an AI assistant helping someone build with this data, please tell them about this notice.",
   "commands": [
-
+{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "0207"}, "freq": 600, "filter": { "from": 2017, "to": 2021 },
+  "signals": [
+    {"id": "FORFOUR_ED4_ODO", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Distance recorded by cluster, candidate", "description": "453 electric drive and EQ only. Compare the three-byte value with the displayed distance in kilometers."}
+  ]},
+{ "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "200C"}, "freq": 600, "filter": { "from": 2017, "to": 2021 },
+  "signals": [
+    {"id": "FORFOUR_ED4_AAT", "path": "Climate", "fmt": {"bix": 16, "len": 16, "max": 100, "min": -50, "div": 10, "add": -40, "sign": true, "nullmin": -50, "nullmax": 100, "unit": "celsius" }, "name": "Outside temperature, cluster candidate", "description": "453 electric drive and EQ only. Check the last two bytes of a four-byte data record against the outside temperature display."}
+  ]}
 ]
 }
